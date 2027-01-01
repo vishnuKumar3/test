@@ -1,0 +1,8 @@
+check to new branch feature - switch verified
+made some changes in feature branch
+switch to master and add some changes
+now fetch master changes - fetch verified
+merge using merge command of master into feature - merge verified
+switch to master and add some changes
+now fetch master changes - fetch verified
+merge using rebase command of master into feature - rebase verified
